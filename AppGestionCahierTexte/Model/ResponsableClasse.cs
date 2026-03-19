@@ -1,0 +1,17 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel.DataAnnotations.Schema;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace AppGestionCahierTexte.Model
+{
+    public class ResponsableClasse:Utilisateur
+    {
+        public int IdClasse { get; set; }
+
+        [ForeignKey("IdClasse")]
+        public virtual Classe Classe { get; set; }
+    }
+}
